@@ -1448,7 +1448,7 @@ p:last-child {
 
 .why-pillars-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(3, 1fr);
   gap: var(--space-md);
 }
 
@@ -2289,9 +2289,18 @@ p:last-child {
   .industries-grid {
     grid-template-columns: repeat(2, 1fr);
   }
+  .why-pillars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .footer-top-grid {
     grid-template-columns: 1fr 1fr;
     gap: var(--space-lg);
+  }
+}
+
+@media (max-width: 640px) {
+  .why-pillars-grid {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2699,7 +2708,7 @@ body.page-why-us .hero-fullbleed {
 }
 
 .trust-metric-card:last-child {
-  border-right: 1px solid #D9E6F2 !important;
+  border-right: none !important;
 }
 
 .trust-metric-card:hover {
